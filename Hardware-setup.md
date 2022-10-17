@@ -8,7 +8,7 @@
 _For simple cables_, [**Alexander Grau**'s method](http://grauonline.de/wordpress/wp-content/uploads/obd_adapter_arduino.jpg) is the most straightforward.
 * The idea is to cut the connection between the level shifter and the USB chip on the TX (transmit line) so it doesn't interfere with our communications.
 * The TX (receive line) can be left alone because it has no negative effects on communication.
-* The both 5V and 12V power to the cable are necessary, read below about power options... and don't forget the ground!
+* The both 5V and 12V power to the cable are necessary, read about power options [here](https://github.com/domnulvlad/KW1281_dv/wiki/Powering-options)... and don't forget the ground!
 
 _It's also possible with more complicated cables_, as [**mkirbst** shows on GitHub](https://github.com/mkirbst/lupo-gti-tripcomputer-kw1281).
 * The core idea is the same, but the author chose to cut both data lines.
