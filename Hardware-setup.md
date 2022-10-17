@@ -23,5 +23,5 @@ As I had one of the cheaper interfaces, I chose **Alexander**'s method, but I al
 
 My board, with the OBD2 connector removed
 
-![Back side, before mod](https://github.com/domnulvlad/KW1281_dv/media/PCB_back-side_before.png)
-![Front side, before mod](https://github.com/domnulvlad/KW1281_dv/media/PCB_front-side_before.png)
+![Back side, before mod](../media/PCB_back-side_before.png)
+![Front side, before mod](../media/PCB_front-side_before.png)
