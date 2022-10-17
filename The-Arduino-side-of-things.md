@@ -32,6 +32,4 @@ Please refer to the included demo for in-depth usage tutorials.
 - `keepAlive()` - don't let the connection stop while not fetching data, if not used the communication would die after ~250ms of inactivity
 - `define_reset_function(function)` - define which function to execute if the communication resets (explained in the demo).
 - `define_wait_5baud_function(function)` - define which function to execute while the communication is initialising (explained in the demo).
-
-#### Exit codes
-All functions return different exit codes in case of errors. They are all defined in the `KW1281_dv.h` file and are showcased in the demo.
+* **All functions return different exit codes in case of errors. They are all defined in the `KW1281_dv.h` file and are showcased in the demo.**
