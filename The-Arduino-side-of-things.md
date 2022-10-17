@@ -13,8 +13,8 @@ Also included is a full library demo, `KW1281_dv_Demo.ino`.
 Please refer to the included demo for in-depth usage tutorials.
 
 - `KW1281_dv KWP(RX, TX)` - create the object, specifying to which pins RX and TX are connected, can be any digital pins except for 0 and 1.
-- `connect(address, baudrate, id, coding, wsc)` - attempt connecting to an address (0x01-0xFF) at a baudrate (4800/9600/10400), will store the control module's model number into "id" (character array), the current coding into "coding" and the workshop code into "wsc".
-- `VIN(id)` - will store the control module's identification field (which often contains serial numbers or the vehicle's VIN) into "id" (character array).
+- `connect(address, baudrate, id, coding, wsc)` - attempt connecting to an address (0x01-0xFF) at a baudrate (4800/9600/10400), will store the control module's model number into "id" (character array, min size of 37), the current coding into "coding" and the workshop code into "wsc".
+- `VIN(id)` - will store the control module's identification field (which often contains serial numbers or the vehicle's VIN) into "id" (character array, min size of 37).
 - `Login(login_code, wsc)` - attempt to login with a code, the workshop code can be random, but if you want to recode it, you will have to provide the desired wsc and then recode
 - `Coding(code, wsc)` - recode the module. This will also store the coding it reads after the operation is completed (into the same variable that provided the code).
 - `readFaults(dtc, startFrom, amount)` - will read the module's fault codes and store them into "dtc" (16-bit variable array), starting from the "startFrom"-th DTC and storing the "amount" number of them. Considerations:
@@ -28,7 +28,7 @@ Please refer to the included demo for in-depth usage tutorials.
 - `SingleReading(group, index, value)` - store the "index"-th reading from a group into the "value" float-variable.
 - `MeasBlocksWithUnits(group, value1, value2, value3, value4, type1, type2, type3, type4)` - in addition to MeasBlocks(), it also stores the 4 variables required for determining the units of measurement for each value.
 - `SingleReadingWithUnits(group, index, type, value)` - in addition to SingleReading(), it also stores the variable required for determining the units of measurement for the value.
-- `getUnits(type, units)` - it's given the variable returned by the functions above and it stores the units of measurement in the "units" character array.
+- `getUnits(type, units)` - it's given the variable returned by the functions above and it stores the units of measurement in the "units" character array (array with a size large enough to store all characters in a unit + 1).
 - `keepAlive()` - don't let the connection stop while not fetching data, if not used the communication would die after ~250ms of inactivity
 - `define_reset_function(function)` - define which function to execute if the communication resets (explained in the demo).
 - `define_wait_5baud_function(function)` - define which function to execute while the communication is initialising (explained in the demo).
