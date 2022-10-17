@@ -21,6 +21,7 @@ As I had one of the cheaper interfaces, I chose **Alexander**'s method, but I al
 - Next, I soldered the TX line (point on the cut trace, on the LM393's side) to where USB D- previously was (white wire from USB cable), and then the RX line (point on the circuit board connected as close as possible to the LM393 level shifter) to where D+ previously was (green wire from USB cable). Of course, it's your own choice whether RX and TX correspond to D- and D+ or vice-versa, but don't forget which way you chose.
 - *Warning*, as with every modified USB cable that isn't actual USB anymore... please don't plug it into a computer after modifying!
 
+#### Photos
 My board, before modifying it:
 ![PCB_front-side_before](https://user-images.githubusercontent.com/64601697/196186615-781282a3-7dae-42bd-a773-d458d1298174.png) 
 ![PCB_back-side_before](https://user-images.githubusercontent.com/64601697/196186776-271a370c-5a24-46e8-b939-667159e130e5.png)
