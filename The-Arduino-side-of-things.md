@@ -14,6 +14,7 @@ Please refer to the included demo for in-depth usage tutorials.
 
 - `KW1281_dv KWP(RX, TX)` - create the object, specifying to which pins RX and TX are connected, can be any digital pins except for 0 and 1.
 - `connect(address, baudrate, id, coding, wsc)` - attempt connecting to an address (0x01-0xFF) at a baudrate (4800/9600/10400), will store the control module's model number into "id" (character array, min size of 37), the current coding into "coding" and the workshop code into "wsc".
+- `disconnect()` - reset relevant variables to 0.
 - `VIN(id)` - will store the control module's identification field (which often contains serial numbers or the vehicle's VIN) into "id" (character array, min size of 37).
 - `Login(login_code, wsc)` - attempt to login with a code, the workshop code can be random, but if you want to recode it, you will have to provide the desired wsc and then recode
 - `Coding(code, wsc)` - recode the module. This will also store the coding it reads after the operation is completed (into the same variable that provided the code).
