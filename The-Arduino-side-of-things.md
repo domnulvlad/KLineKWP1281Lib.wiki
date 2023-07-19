@@ -16,5 +16,5 @@ If the code does not fit on your selected microcontroller, it is possible to red
 
 ---
 
-### This page is a work in progress, it will also contain documentation 😁
+## This page is a work in progress, it will also contain documentation 😁
 *All functions are very well documented in the .h and .cpp files of the library.*
