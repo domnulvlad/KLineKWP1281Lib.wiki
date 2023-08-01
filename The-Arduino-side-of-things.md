@@ -1,4 +1,4 @@
-This libraryhas been tested well on the Arduino, MEGA, UNO and Nano, and on the ESP32 and ESP8266.
+This library has been tested well on the Arduino, MEGA, UNO and Nano, and on the ESP32 and ESP8266.
 
 Included are two library demos, `connection_test.ino` and `measurement_test.ino`.
 
@@ -12,7 +12,8 @@ Please refer to the included demos for simple usage tutorials.
 ## Saving memory
 The `measurement_test.ino` demo does not fit on the Arduino UNO by default. It is possible to reduce the size of the library by editing the options found at the top of the `KLineKWP1281Lib/src/KLineKWP1281Lib.h` file.
 * Comment out the line `#define KWP1281_DEBUG_SUPPORTED` to remove all debugging strings, if you don't plan on using the feature.
-* Comment out the line `#define KWP1281_TEXT_TABLE_SUPPORTED` to remove all measurement strings (there is a special type of measurement in a Measuring Block that returns text; disabling this will result in the returned string being `"ENA25!"` if this special type is encountered). You can see these strings in the `KLineKWP1281Lib/src/text_table.h` file.
+* Comment out the line `#define KWP1281_TEXT_TABLE_SUPPORTED` to remove all measurement strings (there is a special type of measurement in a Measuring Block that returns text; disabling this will result in the string returned by `getMeasurementUnits()` being `"EN_f25"` if this special type is encountered). You can see these strings in the `KLineKWP1281Lib/src/text_table.h` file.
+* Comment out the line `#define KWP1281_FAULT_CODE_ELABORATION_SUPPORTED`; disabling this will result in the string returned by `getFaultElaboration()` being `"EN_elb"`.
 
 ---
 
