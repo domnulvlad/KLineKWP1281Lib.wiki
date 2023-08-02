@@ -16,4 +16,4 @@ The measurement demo sketches do not fit on the Arduino UNO by default. It is po
 ---
 
 ## This page is a work in progress, it will also contain documentation 😁
-*All functions are very well documented in the .h and .cpp files of the library.*
+*All functions are documented in the .h and .cpp files of the library.*
