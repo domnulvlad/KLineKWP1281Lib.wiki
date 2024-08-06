@@ -10,7 +10,7 @@ Their approach of disconnecting from the ECU, connecting to the cluster, disconn
 
 So, how could we get over the limitation imposed by the protocol, of only one connection at a time? I have thought about something simple: cutting the target module's K-line wire (cluster in this case), so that it's not connected to the "global" line anymore. Of course, this would mean a regular scan tool would no longer be able to reach it anymore until the wire is reconnected. This could be solved by a toggle switch hidden away somewhere.
 
-Now that our module's K-line is free from the other modules' K-lines, what do we do with it? If you are using the ESP32 platform, it's pretty easy, provided you are comfortable working with FreeRTOS tasks. The example `07.Dual_K-line_test` shows how to do exactly this.
+Now that our module's K-line is free from the other modules' K-lines, what do we do with it? If you are using the ESP32 platform, it's pretty easy, provided you are comfortable working with FreeRTOS tasks. The example `07.Dual_K-line_test` shows how to do exactly this (it has been moved to the [KLineKWP1281Lib_ESP32](https://github.com/domnulvlad/KLineKWP1281Lib_ESP32) library).
 
 If you are using a platform where you just can't do multitasking, the next best solution would be to get some other microcontroller which manages that separated module, and sends the processed data back to the main microcontroller using some other more reasonable protocol (Serial, I2C, SPI, etc.). All of this is left as an exercise for the reader.
 
